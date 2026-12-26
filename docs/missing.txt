@@ -1,48 +1,32 @@
-Amos 1:195	no Hebrew text in an open version	krauss-lehnwoerter
 Beit Yosef	no address	maggid-meisharim
-Beitsah 4b	book not on disk	immanuel-mahberot
-Daniel 10:54	no Hebrew text in an open version	low-flora
-Daniel 10:58	no Hebrew text in an open version	low-flora
-Daniel 13:54	no Hebrew text in an open version	low-flora
-Daniel 13:58	no Hebrew text in an open version	low-flora
-Daniel 13:59	no Hebrew text in an open version	low-flora
-Daniel 3:39	no Hebrew text in an open version	weiss-dor-dor
-Deuteronomy 48:4	no Hebrew text in an open version	kaftor-va-ferah
-Deuteronomy 5:31	no Hebrew text in an open version	immanuel-mahberot
-Deuteronomy 5:32	no Hebrew text in an open version	immanuel-mahberot
-Ecclesiastes 971	no Hebrew text in an open version	arukh
-Esther 1045	no Hebrew text in an open version	arukh
-Exodus 20:24	no Hebrew text in an open version	weiss-dor-dor
-Exodus 3:46	no Hebrew text in an open version	krochmal-moreh
-Ezekiel 336	no Hebrew text in an open version	tzitzat-novel-tzvi
-Ezekiel 361	no Hebrew text in an open version	arukh
-Ezekiel 9:16	no Hebrew text in an open version	zunz-vortraege
-Ezra 13:36	no Hebrew text in an open version	weiss-dor-dor
-Ezra 13:40	no Hebrew text in an open version	weiss-dor-dor
-Ezra 3:66	no Hebrew text in an open version	weiss-dor-dor
-Ezra 4:30	no Hebrew text in an open version	weiss-dor-dor
-Ezra 5:49	no Hebrew text in an open version	weiss-dor-dor
-Genesis 30:77	no Hebrew text in an open version	low-flora
-Genesis 67:21	no Hebrew text in an open version	krauss-lehnwoerter
-Genesis Rabbah 33:3	book not on disk	meiri-avot-introduction
-I Chronicles 106:23-34	no Hebrew text in an open version	weiss-dor-dor
-I Chronicles 21:31	no Hebrew text in an open version	weiss-dor-dor
-II Chronicles 16:27	no Hebrew text in an open version	zunz-vortraege
-Ibn Ezra on Ecclesiastes 1:1	book not on disk	krochmal-moreh
-Ibn Ezra on Leviticus 23:30	book not on disk	krochmal-moreh
-Ibn Ezra on Numbers 24:17	book not on disk	krochmal-moreh
+Daniel 10:54	no such verse, shown without a link	low-flora
+Daniel 10:58	no such verse, shown without a link	low-flora
+Daniel 13:54	no such verse, shown without a link	low-flora
+Daniel 13:58	no such verse, shown without a link	low-flora
+Daniel 13:59	no such verse, shown without a link	low-flora
+Daniel 3:39	no such verse, shown without a link	weiss-dor-dor
+Deuteronomy 48:4	no such verse, shown without a link	kaftor-va-ferah
+Exodus 3:46	no such verse, shown without a link	krochmal-moreh
+Ezekiel 9:16	no such verse, shown without a link	zunz-vortraege
+Ezra 13:36	no such verse, shown without a link	weiss-dor-dor
+Ezra 13:40	no such verse, shown without a link	weiss-dor-dor
+Ezra 3:66	no such verse, shown without a link	weiss-dor-dor
+Ezra 4:30	no such verse, shown without a link	weiss-dor-dor
+Ezra 5:49	no such verse, shown without a link	weiss-dor-dor
+Genesis 30:77	no such verse, shown without a link	low-flora
+I Chronicles 106:23-34	no such verse, shown without a link	weiss-dor-dor
+I Chronicles 21:31	no such verse, shown without a link	weiss-dor-dor
+II Chronicles 16:27	no such verse, shown without a link	zunz-vortraege
 Iggerot HaRambam, Iggeret Kanaut	no address	iggerot-kenaot
 Immanuel of Rome on Proverbs	no address	immanuel-mahberot
-Isaiah 53:13	no Hebrew text in an open version	arukh
-Jerusalem Talmud Niddah	no address	krauss-lehnwoerter
+Isaiah 53:13	no such verse, shown without a link	arukh
 Jerusalem Talmud Shabbat	no address	krauss-lehnwoerter
-Job 27:24	no Hebrew text in an open version	rapoport-toladot
-Job 919	no Hebrew text in an open version	arukh
-Judges 28:51	no Hebrew text in an open version	low-flora
-Judges 42	no Hebrew text in an open version	tzitzat-novel-tzvi
-Judges 67	no Hebrew text in an open version	arukh
+Job 27:24	no such verse, shown without a link	rapoport-toladot
+Judges 28:51	no such verse, shown without a link	low-flora
 Maggid Meisharim	no address	maggid-meisharim
 Malachi 2:6-5	no Hebrew text in an open version	weiss-dor-dor
+Midrash Mishlei 15	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 19	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 2	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 21	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 24	no Hebrew text in an open version	krauss-lehnwoerter
@@ -50,73 +34,23 @@ Midrash Mishlei 26	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 27	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 31	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 6	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 8	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 9	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 9:1	no Hebrew text in an open version	krauss-lehnwoerter
-Mishnah Bava Qamma 5:5	book not on disk	immanuel-mahberot
-Mishnah Kelim 15:9	no Hebrew text in an open version	krauss-lehnwoerter
-Mishnah Ohalot 1:6	book not on disk	immanuel-mahberot
-Mishnah Shabbat 3:8	no Hebrew text in an open version	krauss-lehnwoerter
-Mishnah Temurah 3:6	no Hebrew text in an open version	krauss-lehnwoerter
-Moed Qatan 6b	book not on disk	immanuel-mahberot
-Nehemiah 4:29	no Hebrew text in an open version	weiss-dor-dor
-Nehemiah 7:73	no Hebrew text in an open version	zunz-vortraege
-Numbers 23:41	no Hebrew text in an open version	low-flora
-Numbers 41:44	no Hebrew text in an open version	zunz-vortraege
-Pesah 105a	book not on disk	glikl
-Proverbs 945	no Hebrew text in an open version	arukh
-Proverbs 955	no Hebrew text in an open version	arukh
-Proverbs 960	no Hebrew text in an open version	arukh
-Proverbs 961	no Hebrew text in an open version	arukh
-Psalms 155:9	no Hebrew text in an open version	low-flora
-Psalms 3:12	no Hebrew text in an open version	arukh
-Psalms 58:18	no Hebrew text in an open version	low-flora
-Psalms 65:16	no Hebrew text in an open version	arukh
-Psalms 67:31	no Hebrew text in an open version	low-flora
-Psalms 761	no Hebrew text in an open version	arukh
-Psalms 794	no Hebrew text in an open version	arukh
-Psalms 873	no Hebrew text in an open version	arukh
-Psalms 874	no Hebrew text in an open version	arukh
-Psalms 883	no Hebrew text in an open version	arukh
-Ramban on Deuteronomy 32:40	book not on disk	krochmal-moreh
-Ramban on Exodus 13:16	book not on disk	krochmal-moreh
-Ramban on Genesis 17:1	book not on disk	krochmal-moreh
-Ramban on Genesis 1:1	book not on disk	krochmal-moreh
-Ramban on Genesis 2:7	book not on disk	krochmal-moreh
-Ramban on Genesis 4:1	book not on disk	krochmal-moreh
-Ramban on Genesis 6:6	book not on disk	krochmal-moreh
-Rashi on Deuteronomy 25:18	book not on disk	maggid-meisharim
-Rashi on Deuteronomy 28:64	book not on disk	tzitzat-novel-tzvi
-Rashi on Exodus 10:1	book not on disk	maagal-tov
-Rashi on Exodus 1:1	book not on disk	maggid-meisharim
-Rashi on Exodus 1:7	book not on disk	maggid-meisharim
-Rashi on Exodus 23:9	book not on disk	arukh
-Rashi on Exodus 6:2	book not on disk	maggid-meisharim
-Rashi on Jeremiah 52:9	book not on disk	kaftor-va-ferah
-Rashi on Joshua 13:5	book not on disk	kaftor-va-ferah
-Rashi on Leviticus 26:1	book not on disk	tzitzat-novel-tzvi
-Rashi on Leviticus 26:41	book not on disk	tzitzat-novel-tzvi
-Rashi on Numbers 31:21	book not on disk	maggid-meisharim
-Rashi on Song of Songs 6:12	book not on disk	krochmal-moreh
+Nehemiah 4:29	no such verse, shown without a link	weiss-dor-dor
+Nehemiah 7:73	no such verse, shown without a link	zunz-vortraege
+Numbers 23:41	no such verse, shown without a link	low-flora
+Numbers 41:44	no such verse, shown without a link	zunz-vortraege
+Psalms 155:9	no such verse, shown without a link	low-flora
+Psalms 3:12	no such verse, shown without a link	arukh
+Psalms 58:18	no such verse, shown without a link	low-flora
+Psalms 65:16	no such verse, shown without a link	arukh
+Psalms 67:31	no such verse, shown without a link	low-flora
 Sefer HeArukh	no address	arukh
 Shulchan Arukh, Orach Chayim	no address	maggid-meisharim
-Tosefta Berakhot 7	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Challah 2:11	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Kelim 3	book not on disk	krauss-lehnwoerter
-Tosefta Makkot 4:15	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Oktzin 1:2	book not on disk	arukh
-Tosefta Parah 9:8	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Rosh Hashanah 4	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Sanhedrin 13:2	no Hebrew text in an open version	immanuel-mahberot
-Tosefta Sheviit 4:21	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Sukkah 3:12	no Hebrew text in an open version	krauss-lehnwoerter
-Tosefta Taanit 1	book not on disk	low-flora
-Tosefta Taanit 2	book not on disk	frankel-darkhe, low-flora
-Tosefta Taanit 2:1	book not on disk	arukh
-Tosefta Taanit 3	book not on disk	krauss-lehnwoerter
-Tosefta Taanit 3:7	book not on disk	arukh
 Yalkut Shimoni on Nach 103	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1044	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 1045	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 1045	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 1046	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1048	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1049	no Hebrew text in an open version	krauss-lehnwoerter
@@ -168,27 +102,27 @@ Yalkut Shimoni on Nach 320	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 321	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 332	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 335	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 336	no Hebrew text in an open version	tzitzat-novel-tzvi
 Yalkut Shimoni on Nach 340	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 346	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 349	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 351	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 361	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 361	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 362	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 363	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 380	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 389	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 390	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 396	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 391	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 397	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 399	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 403	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 410	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 42	no Hebrew text in an open version	tzitzat-novel-tzvi
 Yalkut Shimoni on Nach 428	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 429	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 439	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 445	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 446	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 448	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 450	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 452	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 457	no Hebrew text in an open version	krauss-lehnwoerter
@@ -201,7 +135,7 @@ Yalkut Shimoni on Nach 474	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 478	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 478:2	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 480	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 481	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 488	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 499	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 503	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 510	no Hebrew text in an open version	krauss-lehnwoerter
@@ -228,12 +162,18 @@ Yalkut Shimoni on Nach 587	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 593	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 601	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 624	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 67	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 70	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 721	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 756	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 761	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 77	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 78	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 794	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 83	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 873	no Hebrew text in an open version	arukh
+Yalkut Shimoni on Nach 874	no Hebrew text in an open version	arukh
+Yalkut Shimoni on Nach 883	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 89	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 897	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 901	no Hebrew text in an open version	krauss-lehnwoerter
@@ -243,22 +183,25 @@ Yalkut Shimoni on Nach 907	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 913	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 914	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 916	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 919	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 919	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 92	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 920	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 924	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 935	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 944	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 945	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 946	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 947:16	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 950	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 953	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 955	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 959	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 960	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 961	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 960	no Hebrew text in an open version	arukh, krauss-lehnwoerter
+Yalkut Shimoni on Nach 961	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 967	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 968	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 969	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 971	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 972	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 973	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 979	no Hebrew text in an open version	krauss-lehnwoerter
@@ -271,7 +214,6 @@ Yalkut Shimoni on Nach 992	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Torah 272	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Torah 370	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Torah 777	no Hebrew text in an open version	krauss-lehnwoerter
-Yoḥai 12:6	book not on disk	maggid-meisharim
 Zohar	no address	maggid-meisharim
 Zohar, Introduction 15:7	no Hebrew text in an open version	tzitzat-novel-tzvi
 texts/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael	no address	mishnat-eretz-yisrael

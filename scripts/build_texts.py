@@ -45,6 +45,20 @@ def tables() -> tuple[dict, dict, dict]:
 
 BOOKS, TRACT, MIDRASH = tables()
 BIBLE = set(BOOKS.values())
+VERSES = {b: [int(x) for x in v.split()] for b, v in re.findall(r'"([^"]+)": "([\d ]+)"', JS.read_text("utf-8").split("var VERSES = {")[1].split("};")[0])}
+
+
+def place(book: str, ch: str, v: str, end: str, before: str) -> str | None:
+    """The same as verseRef() in os-verses.js."""
+    n = VERSES[book]
+    if book == "Ezra" and re.search(r"(?:\d|I|V)\s*$", before):
+        return None
+    if not 0 < int(ch) <= len(n):
+        return f"Yalkut Shimoni on Nach {ch}" if "Yalkut" in before and not v and list(VERSES).index(book) > 4 else None
+    if v and not 0 < int(v) <= n[int(ch) - 1]:
+        return None
+    end = min(int(end), n[int(ch) - 1]) if end else 0
+    return f"{book} {ch}" + (f":{v}" + (f"-{end}" if end > int(v) else "") if v else "")
 
 
 def one_of(d: dict) -> str:
@@ -61,13 +75,16 @@ def refs_in_text(t: str):
     for m in FIND.finditer(t):
         if m[2]:
             one = m[2] == "Obad" and not m[4]
-            yield (m[1] or "") + BOOKS[m[2]] + " " + ("1:" if one else "") + m[3] + (":" + m[4] + ("-" + m[5] if m[5] else "") if m[4] else "")
-        elif m[6]:
+            before = t[:m.start()]
+            r = place(BOOKS[m[2]], "1", m[3], "", before) if one else place(BOOKS[m[2]], m[3], m[4], m[5], before)
+            if r:
+                yield r if r.startswith("Yalkut") else (m[1] or "") + r
+        elif m[6] and m[7] != "Yoḥai":
             t_, loc = TRACT.get(m[7], m[7]), m[8].replace("–", "-")
             loc = re.sub(r"^(\d+)([ab])-([ab])$", r"\1\2-\1\3", loc)
             pre = "" if t_ == "Pirkei Avot" else {"b": "", "m": "Mishnah ", "y": "Jerusalem Talmud ", "t": "Tosefta "}[m[6]]
             yield pre + t_ + " " + loc
-        else:
+        elif m[9]:
             yield MIDRASH[m[9]] + " " + m[10]
 
 
@@ -92,6 +109,12 @@ def collect() -> dict[str, set]:
                     for r in refs_in_text(html.unescape(re.sub(r"<[^>]+>", "", m))):
                         refs[norm(r)].add(d.name)
     return {r: v for r, v in refs.items() if "$" not in r}
+
+
+def no_such_verse(ref: str) -> bool:
+    """A link that the readers' data has as printed; os-verses.js shows it without a link."""
+    m = re.fullmatch(r"(.+?) (\d+)(?::(\d+))?(?:-(\d+))?", ref)
+    return bool(m and m[1] in VERSES and not place(m[1], m[2], m[3] or "", m[4] or "", ""))
 
 
 # ---- 2. the texts ----
@@ -254,7 +277,8 @@ def main() -> None:
     for f in VERSIONS.rglob("*.json"):
         folders[f.parent.parent.name].append(f)
     names = {n.lower().replace("_", "?"): n for n in folders}
-    names |= {k: names[v] for k, v in {"mishnah taanit": "mishnah ta'anit", "eichah rabbah": "eikhah rabbah"}.items() if v in names}
+    names |= {k: names[v] for k, v in {"mishnah taanit": "mishnah ta'anit", "eichah rabbah": "eikhah rabbah", "genesis rabbah": "bereshit rabbah",
+                                              "tosefta taanit": "tosefta taanit (lieberman)", "tosefta oktzin": "tosefta oktsin"}.items() if v in names}
     print(f"{len(refs):,} passages in {len(set().union(*refs.values()))} readers; {len(folders)} books on disk", flush=True)
 
     by_book, missing = collections.defaultdict(list), []
@@ -285,7 +309,7 @@ def main() -> None:
             hv, he = book.find("he", node, address, bible)
             ev, en = book.find("en", node, address, bible)
             if not he:                                               # the popup without the original is no popup: Sefaria's API has perhaps a version that we may not copy
-                missing.append((r, "no Hebrew text in an open version"))
+                missing.append((r, "no such verse, shown without a link" if no_such_verse(r) else "no Hebrew text in an open version"))
                 continue
             f = files[(slug(title), re.match(r"\d+[ab]?", address)[0])]
             f["b"] = title
@@ -319,18 +343,34 @@ def page(used: dict, n: int) -> None:
         f'<tr><td>{f"<a href={chr(34)}{html.escape(src)}{chr(34)}>" if src.startswith("http") else ""}{html.escape(t)}{"</a>" if src.startswith("http") else ""}</td>'
         f'<td>{lic}</td><td>{html.escape(", ".join(sorted(b)[:6]))}{f" and {len(b) - 6} more" if len(b) > 6 else ""}</td></tr>\n'
         for (t, lic, src), b in sorted(used.items(), key=lambda x: -sum(x[1].values())))
-    (OUT / "index.html").write_text(f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Texts of the reference popups: Open Seforim</title><meta name="robots" content="noindex">
-<style>body{{font:1rem/1.6 Georgia,serif;max-width:60rem;margin:2rem auto;padding:0 1rem}}table{{border-collapse:collapse;width:100%}}
-th,td{{text-align:left;vertical-align:top;padding:.35rem .5rem;border-bottom:1px solid #ddd;overflow-wrap:break-word}}td:nth-child(2){{white-space:nowrap}}
-@media(max-width:600px){{body{{margin:1rem auto}}table{{font-size:.9rem}}th,td{{padding:.35rem .3rem}}}}</style></head><body>
-<h1>Texts of the reference popups</h1>
-<p>The readers of <a href="https://openseforim.org/">Open Seforim</a> show a cited passage when the reader taps the reference. The {n:,} passages here come from
-<a href="https://www.sefaria.org/">Sefaria</a>, which publishes each version of a text with its licence. Each version below keeps its own licence; the licence of
-Open Seforim’s translations does not apply to it.</p>
-<table><thead><tr><th>Version</th><th>Licence</th><th>Books</th></tr></thead><tbody>
+    about = (JUDAICA / "openseforim-site/about/index.html").read_text("utf-8")          # the design of the site: its head, header (os.js) and footer
+    early, foot = re.search(r"<!--os:early-->.*?<!--/os:early-->", about, re.S)[0], re.search(r'<footer class="os-foot">.*?</footer>', about, re.S)[0]
+    (OUT / "index.html").write_text(f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">{early}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texts of the reference popups · Open Seforim</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/os.css">
+<script src="/assets/os.js" defer></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+.versions{{border-collapse:collapse;width:100%;font-size:.95rem}}
+.versions th,.versions td{{text-align:left;vertical-align:top;padding:.45rem .7rem .45rem 0;border-bottom:1px solid var(--os-line,#8884);overflow-wrap:break-word}}
+.versions th:nth-child(2),.versions td:nth-child(2){{white-space:nowrap}}
+@media(max-width:600px){{.versions{{font-size:.85rem}}}}
+</style>
+</head><body class="os-landing">
+<main class="wrap prose">
+  <section class="hero">
+    <h1>Texts of the reference popups</h1>
+    <p>A tap on a reference in the readers shows the cited passage. The {n:,} passages here come from <a href="https://www.sefaria.org/">Sefaria</a>, which
+    publishes each version of a text with its licence. Each version below keeps its own licence; the licence of Open Seforim’s translations does not
+    apply to it.</p>
+  </section>
+<table class="versions"><thead><tr><th>Version</th><th>Licence</th><th>Books</th></tr></thead><tbody>
 {rows}</tbody></table>
+</main>
+{foot}
 </body></html>
 """, "utf-8", newline="\n")
 
