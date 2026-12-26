@@ -48,6 +48,7 @@ Psalms 65:16	no such verse, shown without a link	arukh
 Psalms 67:31	no such verse, shown without a link	low-flora
 Sefer HeArukh	no address	arukh
 Shulchan Arukh, Orach Chayim	no address	maggid-meisharim
+The Antiquities of the Jews 15:10:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 103	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1044	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1045	no Hebrew text in an open version	arukh, krauss-lehnwoerter
