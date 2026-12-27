@@ -6,6 +6,8 @@
    links to sefaria.org, and the references inside span.ref that assets/os-verses.js turns into buttons (its own tables are read).
 2. Finds each passage in Sefaria's version files (sefaria-versions/, a copy of gs://sefaria-export/json, one file for each version, each with
    its licence). Only a version with an open licence is used (LICENCES); the one with the highest priority at Sefaria comes first, as in the API.
+   The works that Sefaria does not have come from the Dicta library (sources/dicta/, made by scripts/dicta_sections.py): the links that oskit.dicta_refs
+   puts in the pages (a.ref with data-ref).
 3. Writes docs/<book>/<section>.json with the cited passages of that chapter or leaf, docs/index.html with the versions and their licences,
    and docs/missing.txt: what is not here; the popup asks Sefaria's API for it.
 
@@ -28,6 +30,7 @@ JS = JUDAICA / "openseforim-site/assets/os-verses.js"
 OUT = ROOT / "docs"
 LICENCES = {"Public Domain": "public domain", "PD": "public domain", "CC0": "CC0", "CC-BY": "CC BY", "CC-BY-SA": "CC BY-SA", "CC-BY-NC": "CC BY-NC"}
 HE_BIBLE, EN_BIBLE = "Miqra according to the Masorah", ["The Koren Jerusalem Bible", "The Holy Scriptures: A New Translation (JPS 1917)"]
+DICTA = {d["title"]: d for d in (json.loads(f.read_text("utf-8")) for f in sorted((ROOT / "sources/dicta").glob("*.json")))}
 OTHER_LANGUAGE = re.compile(r"\[[a-zA-Z]{2,3}\]")
 
 
@@ -104,6 +107,8 @@ def collect() -> dict[str, set]:
             t = f.read_text("utf-8", "ignore").replace("&#x27;", "'")
             for m in re.findall(r'href="https://www\.sefaria\.org/([^"?#]+)', t):
                 refs[norm(urllib.parse.unquote(html.unescape(m)))].add(d.name)
+            for m in re.findall(r'<a class="ref" href="https://library\.dicta\.org\.il/[^"]*" data-ref="([^"]+)"', t):
+                refs[html.unescape(m)].add(d.name)
             for m in re.findall(r'<span class="ref"[^>]*>(.*?)</span>', t, re.S):
                 if "<a" not in m and "<button" not in m:
                     for r in refs_in_text(html.unescape(re.sub(r"<[^>]+>", "", m))):
@@ -281,6 +286,7 @@ def main() -> None:
                                               "tosefta taanit": "tosefta taanit (lieberman)", "tosefta oktzin": "tosefta oktsin"}.items() if v in names}
     print(f"{len(refs):,} passages in {len(set().union(*refs.values()))} readers; {len(folders)} books on disk", flush=True)
 
+    by_dicta = collections.defaultdict(list)
     by_book, missing = collections.defaultdict(list), []
     for r in sorted(refs):
         m = re.match(r"^(.*?) (\d+[ab]?(?:[:\-]\d+[ab]?)*)$", r)
@@ -290,7 +296,9 @@ def main() -> None:
             if low[:i] in names and (i == len(low) or low[i] == ","):
                 name, node = names[low[:i]], [x.strip() for x in title[i:].strip(", ").split(", ") if x.strip()]
                 break
-        if m and name:
+        if m and title in DICTA:
+            by_dicta[title].append((r, m[2]))
+        elif m and name:
             by_book[name].append((r, title, node, m[2]))
         else:
             missing.append((r, "no address" if not m else "book not on disk"))
@@ -333,6 +341,20 @@ def main() -> None:
             size, count = size + len(t.encode("utf-8")), count + 1
         if k % 60 == 0:
             print(f"{k}/{len(by_book)} books", flush=True)
+    for title, items in sorted(by_dicta.items()):
+        d = DICTA[title]
+        version, there = [f"Dicta Library, machine-read from the print {d['print']}, not corrected", "CC BY-SA 4.0"], 0
+        for r, no in items:
+            if no not in d["r"]:
+                missing.append((r, "section not found in Dicta's text"))
+                continue
+            p = OUT / slug(title) / f"{no}.json"
+            p.parent.mkdir(exist_ok=True)
+            t = json.dumps({"b": title, "s": ["Dicta", d["url"]], "v": [version], "r": {no: [0, html.escape(d["r"][no], quote=False), -1, "", f"{d['he']} {gematria(int(no))}"]}},
+                           ensure_ascii=False, separators=(",", ":"))
+            p.write_text(t, "utf-8", newline="\n")
+            size, count, n, there = size + len(t.encode("utf-8")), count + 1, n + 1, there + 1
+        used[(version[0], version[1], d["url"])][title] += there
     (OUT / "missing.txt").write_text("".join(f"{r}\t{w}\t{', '.join(sorted(refs[r]))}\n" for r, w in sorted(missing)), "utf-8", newline="\n")
     page(used, n)
     print(f"{n:,} passages written, {len(missing):,} missing {collections.Counter(w for _, w in missing)}; {count:,} files, {size / 1e6:.1f} MB")
@@ -364,7 +386,8 @@ def page(used: dict, n: int) -> None:
   <section class="hero">
     <h1>Texts of the reference popups</h1>
     <p>A tap on a reference in the readers shows the cited passage. The {n:,} passages here come from <a href="https://www.sefaria.org/">Sefaria</a>, which
-    publishes each version of a text with its licence. Each version below keeps its own licence; the licence of Open Seforim’s translations does not
+    publishes each version of a text with its licence, and, for works that Sefaria does not have, from the <a href="https://library.dicta.org.il/">Dicta
+    Library</a>, whose texts are read from the prints by machine and have errors. Each version below keeps its own licence; the licence of Open Seforim’s translations does not
     apply to it.</p>
   </section>
 <table class="versions"><thead><tr><th>Version</th><th>Licence</th><th>Books</th></tr></thead><tbody>

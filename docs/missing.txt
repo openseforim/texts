@@ -3,6 +3,7 @@ Avot DeRabbi Natan, Recension B 12:3	no Hebrew text in an open version	krauss-ar
 Avot DeRabbi Natan, Recension B 12:6	no Hebrew text in an open version	krauss-archaeologie
 Avot DeRabbi Natan, Recension B 27:11	no Hebrew text in an open version	krauss-archaeologie
 Avot DeRabbi Natan, Recension B 29:1	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 34:22	no Hebrew text in an open version	krauss-archaeologie
 Avot DeRabbi Natan, Recension B 42:6	no Hebrew text in an open version	krauss-archaeologie
 Beit Yosef	no address	maggid-meisharim
 Daniel 10:54	no such verse, shown without a link	low-flora
@@ -26,7 +27,12 @@ II Chronicles 16:27	no such verse, shown without a link	zunz-vortraege
 Iggerot HaRambam, Iggeret Kanaut	no address	iggerot-kenaot
 Immanuel of Rome on Proverbs	no address	immanuel-mahberot
 Isaiah 53:13	no such verse, shown without a link	arukh
+Jerusalem Talmud Horayot 3:7	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Maasrot 3:8	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Maasrot 5:4	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Peah 1:5:8	no Hebrew text in an open version	krauss-archaeologie
 Jerusalem Talmud Shabbat	no address	krauss-lehnwoerter
+Jerusalem Talmud Terumot 8:7	no Hebrew text in an open version	krauss-archaeologie
 Job 27:24	no such verse, shown without a link	rapoport-toladot
 Judges 28:51	no such verse, shown without a link	low-flora
 Maggid Meisharim	no address	maggid-meisharim
@@ -139,6 +145,18 @@ The Antiquities of the Jews 8:7:4	no Hebrew text in an open version	krauss-archa
 The Antiquities of the Jews 9:1:2	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 9:4:4	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 9:4:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 1:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Berakhot 4:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 1:23	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 1:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 1:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 1:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 1:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 6:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 2:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 3:16	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 103	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1033:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 1044	no Hebrew text in an open version	krauss-lehnwoerter
