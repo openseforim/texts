@@ -1,4 +1,19 @@
+Aramaic Targum to Ecclesiastes 3:4	book not on disk	krauss-archaeologie
+Aramaic Targum to Job 31:35	book not on disk	krauss-archaeologie
+Aramaic Targum to Job 3:18	book not on disk	krauss-archaeologie
+Aramaic Targum to Proverbs 24:34	book not on disk	krauss-archaeologie
+Aramaic Targum to Psalms 29:6	book not on disk	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 11:11	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 12:3	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 12:6	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 27:11	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 29:1	no Hebrew text in an open version	krauss-archaeologie
+Avot DeRabbi Natan, Recension B 42:6	no Hebrew text in an open version	krauss-archaeologie
 Beit Yosef	no address	maggid-meisharim
+Ben Sira 22:17	no Hebrew text in an open version	krauss-archaeologie
+Bereishit Rabbah 27:1	book not on disk	krauss-archaeologie
+Bereshit Rabbah 15:9	no Hebrew text in an open version	krauss-archaeologie
+Book of Tobit 11:19	no Hebrew text in an open version	krauss-archaeologie
 Daniel 10:54	no such verse, shown without a link	low-flora
 Daniel 10:58	no such verse, shown without a link	low-flora
 Daniel 13:54	no such verse, shown without a link	low-flora
@@ -6,26 +21,69 @@ Daniel 13:58	no such verse, shown without a link	low-flora
 Daniel 13:59	no such verse, shown without a link	low-flora
 Daniel 3:39	no such verse, shown without a link	weiss-dor-dor
 Deuteronomy 48:4	no such verse, shown without a link	kaftor-va-ferah
+Devarim Rabbah 2:27	no Hebrew text in an open version	krauss-archaeologie
+Exodus 20:25	no such verse, shown without a link	krauss-archaeologie
+Exodus 20:26	no such verse, shown without a link	krauss-archaeologie
 Exodus 3:46	no such verse, shown without a link	krochmal-moreh
 Ezekiel 9:16	no such verse, shown without a link	zunz-vortraege
 Ezra 13:36	no such verse, shown without a link	weiss-dor-dor
 Ezra 13:40	no such verse, shown without a link	weiss-dor-dor
+Ezra 15:30	no such verse, shown without a link	krauss-archaeologie
 Ezra 3:66	no such verse, shown without a link	weiss-dor-dor
 Ezra 4:30	no such verse, shown without a link	weiss-dor-dor
+Ezra 5:47	no such verse, shown without a link	krauss-archaeologie
 Ezra 5:49	no such verse, shown without a link	weiss-dor-dor
 Genesis 30:77	no such verse, shown without a link	low-flora
+Graetz, Geschichte der Juden 111:69	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 118:28	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 173:1	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 173:18	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 175:17	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 176:6	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 178:13	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 178:3	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 178:5	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 178:8	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 180:10	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 181:6	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 184:7	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 185:5	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 185:7	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 186:4	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 187:5	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 187:8	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 189:10	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 189:11	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 190:10	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 214:2	book not on disk	krauss-archaeologie
+Graetz, Geschichte der Juden 215:2	book not on disk	krauss-archaeologie
 I Chronicles 106:23-34	no such verse, shown without a link	weiss-dor-dor
 I Chronicles 21:31	no such verse, shown without a link	weiss-dor-dor
 II Chronicles 16:27	no such verse, shown without a link	zunz-vortraege
 Iggerot HaRambam, Iggeret Kanaut	no address	iggerot-kenaot
 Immanuel of Rome on Proverbs	no address	immanuel-mahberot
+Isaiah 2:25	no such verse, shown without a link	krauss-archaeologie
 Isaiah 53:13	no such verse, shown without a link	arukh
+Jerusalem Talmud Avodah Zarah 3:42	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Bava Batra 1:7	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Bava Batra 6:8	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Ketubot 9:11	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Maaser Sheni 4:9	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Nedarim 6:13	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Nedarim 6:39	no Hebrew text in an open version	krauss-archaeologie
 Jerusalem Talmud Shabbat	no address	krauss-lehnwoerter
+Jerusalem Talmud Sheviit 9:39	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Taanit 1:9	no Hebrew text in an open version	krauss-archaeologie
+Jerusalem Talmud Terumot 8:45	no Hebrew text in an open version	krauss-archaeologie
 Job 27:24	no such verse, shown without a link	rapoport-toladot
 Judges 28:51	no such verse, shown without a link	low-flora
+Kinnim 25a	book not on disk	krauss-archaeologie
 Maggid Meisharim	no address	maggid-meisharim
 Malachi 2:6-5	no Hebrew text in an open version	weiss-dor-dor
+Midrash Mishlei 10:1	no Hebrew text in an open version	krauss-archaeologie
+Midrash Mishlei 14:3	no Hebrew text in an open version	krauss-archaeologie
 Midrash Mishlei 15	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 16:3	no Hebrew text in an open version	krauss-archaeologie
 Midrash Mishlei 19	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 2	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 21	no Hebrew text in an open version	krauss-lehnwoerter
@@ -33,23 +91,453 @@ Midrash Mishlei 24	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 26	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 27	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 31	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 5:4	no Hebrew text in an open version	krauss-archaeologie
 Midrash Mishlei 6	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 6:6	no Hebrew text in an open version	krauss-archaeologie
 Midrash Mishlei 8	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 9	no Hebrew text in an open version	krauss-lehnwoerter
-Midrash Mishlei 9:1	no Hebrew text in an open version	krauss-lehnwoerter
+Midrash Mishlei 9:1	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
+Midrash Tanchuma, Re&	no address	krauss-archaeologie
+Midrash Tanchuma, Sh&	no address	krauss-archaeologie
+Mishnah Bava Kamma 6:7	no Hebrew text in an open version	krauss-archaeologie
+Mishnah Kelim 13:9	no Hebrew text in an open version	krauss-archaeologie
+Mishnah Kelim 7:8	no Hebrew text in an open version	krauss-archaeologie
+Mishnah Sanhedrin 6:7	no Hebrew text in an open version	krauss-archaeologie
+Mishnah Ta&	no address	krauss-archaeologie
 Nehemiah 4:29	no such verse, shown without a link	weiss-dor-dor
 Nehemiah 7:73	no such verse, shown without a link	zunz-vortraege
 Numbers 23:41	no such verse, shown without a link	low-flora
 Numbers 41:44	no such verse, shown without a link	zunz-vortraege
+Pesikta D&	no address	krauss-archaeologie
 Psalms 155:9	no such verse, shown without a link	low-flora
 Psalms 3:12	no such verse, shown without a link	arukh
 Psalms 58:18	no such verse, shown without a link	low-flora
 Psalms 65:16	no such verse, shown without a link	arukh
 Psalms 67:31	no such verse, shown without a link	low-flora
+Rambam on Mishnah Avodah Zarah 5:5	book not on disk	krauss-archaeologie
+Rambam on Mishnah Challah 1:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Chullin 12:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Eduyot 2:8	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 10:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 10:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 10:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 11:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 11:8	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 13:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 14:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 15:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 16:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 16:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 16:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 18:3	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 21:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 22:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 23:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 24:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 27:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 28:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 29:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 29:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 2:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 2:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 3:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 4:3	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 5:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kelim 5:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kilayim 9:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Kilayim 9:8	book not on disk	krauss-archaeologie
+Rambam on Mishnah Middot 2:3	book not on disk	krauss-archaeologie
+Rambam on Mishnah Middot 2:5	book not on disk	krauss-archaeologie
+Rambam on Mishnah Mikvaot 9:5	book not on disk	krauss-archaeologie
+Rambam on Mishnah Moed Katan 1:10	book not on disk	krauss-archaeologie
+Rambam on Mishnah Moed Katan 1:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Nazir 9:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Niddah 2:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Niddah 9:6	book not on disk	krauss-archaeologie
+Rambam on Mishnah Niddah 9:8	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 10:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 13:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 13:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 3:7	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 4:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 6:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 8:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Oholot 8:3	book not on disk	krauss-archaeologie
+Rambam on Mishnah Peah 6:5	book not on disk	krauss-archaeologie
+Rambam on Mishnah Sanhedrin 3:3	book not on disk	krauss-archaeologie
+Rambam on Mishnah Sanhedrin 7:4	book not on disk	krauss-archaeologie
+Rambam on Mishnah Shabbat 1:8	book not on disk	krauss-archaeologie
+Rambam on Mishnah Shabbat 20:5	book not on disk	krauss-archaeologie
+Rambam on Mishnah Shabbat 2:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Shabbat 4:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Sheviit 2:2	book not on disk	krauss-archaeologie
+Rambam on Mishnah Sheviit 7:1	book not on disk	krauss-archaeologie
+Rambam on Mishnah Sheviit 8:6	book not on disk	krauss-archaeologie
+Rashbam on Pesachim 109b	book not on disk	krauss-archaeologie
+Rosh on Moed Katan 3:94	book not on disk	krauss-archaeologie
 Sefer HeArukh	no address	arukh
+Shir HaShirim Rabbah 4:13	no Hebrew text in an open version	krauss-archaeologie
 Shulchan Arukh, Orach Chayim	no address	maggid-meisharim
+Sifra, Acharei Mot, Chapter 13:8	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Behar, Chapter 1:3	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Behar, Chapter 4:1	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Behar, Chapter 9:5	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Kedoshim, Chapter 6:2	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Kedoshim, Section 4:13	no Hebrew text in an open version	krauss-archaeologie
+Tamid 36a	no Hebrew text in an open version	krauss-archaeologie
+Targum Jonathan on Deuteronomy 24:6	book not on disk	krauss-archaeologie
+Targum Jonathan on Deuteronomy 28:19	book not on disk	krauss-archaeologie
+Targum Jonathan on Exodus 22:15	book not on disk	krauss-archaeologie
+Targum Jonathan on Exodus 24:10	book not on disk	krauss-archaeologie
+Targum Jonathan on Exodus 32:19	book not on disk	krauss-archaeologie
+Targum Jonathan on Exodus 32:24	book not on disk	krauss-archaeologie
+Targum Jonathan on Ezekiel 27:6	book not on disk	krauss-archaeologie
+Targum Jonathan on Genesis 40:20	book not on disk	krauss-archaeologie
+Targum Jonathan on Genesis 48:9	book not on disk	krauss-archaeologie
+Targum Jonathan on I Samuel 17:6	book not on disk	krauss-archaeologie
+Targum Jonathan on I Samuel 20:20	book not on disk	krauss-archaeologie
+Targum Jonathan on II Kings 5:5	book not on disk	krauss-archaeologie
+Targum Jonathan on Judges 17:5	book not on disk	krauss-archaeologie
+Targum Jonathan on Leviticus 19:26	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 1:2:4	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 1:2:8	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 3:7	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 3:8	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 6:11	book not on disk	krauss-archaeologie
+Targum Sheni on Esther 9:24	book not on disk	krauss-archaeologie
+Targum of I Chronicles 15:20	book not on disk	krauss-archaeologie
+Targum of I Chronicles 15:28	book not on disk	krauss-archaeologie
+The Antiquities of the Jews 10:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 12:2:11	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 12:3:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 12:3:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 12:7:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 13:15:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 13:4:9	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 13:5:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 14:15:12	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 14:1:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 14:4:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 14:7:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 14:9:4	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 15:10:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:11:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:3:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:3:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:3:9	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:9:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 15:9:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 16:10:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 16:4:5	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 16:7:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:10:7	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:13:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:1:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:5:7	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:6:5	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:8:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 17:8:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 18:2:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 18:2:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 18:6:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 18:9:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 20:2:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:11:6	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:12:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:12:6	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:15:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:6:5	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:7:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:7:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:7:5	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:7:6	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:8	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 3:8:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:20	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:23	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:24	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:34	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:37	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 4:8:40	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 5:1:10	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 5:1:14	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:10:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:10:5	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:12:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:8:1	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:9:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 7:9:8	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 8:2:9	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 8:3:8	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 8:7:3	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 8:7:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 9:1:2	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 9:4:4	no Hebrew text in an open version	krauss-archaeologie
+The Antiquities of the Jews 9:4:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 1:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 1:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 1:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 4:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 6:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Avodah Zarah 7:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 1:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 1:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 2:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 4:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 6:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 6:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 6:23	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Batra 6:27	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 10:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 11:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 1:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 3:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:25	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 6:28	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 8:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 8:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Kamma 9:31	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 10:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:24	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:30	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:31	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:32	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:33	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 11:35	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 2:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 2:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 2:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 2:25	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 3:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 3:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 7:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 7:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 8:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 8:25	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 8:27	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 9:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 9:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 9:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bava Metzia 9:32	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Beitzah 2:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Beitzah 3:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Beitzah 3:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Beitzah 3:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Beitzah 3:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Bekhorot 1:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Berakhot 7:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Berakhot 7:2	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Berakhot 7:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Chagigah 2:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Chullin 10:6	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Chullin 6:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 1:24	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 1:25	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 1:29	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 2:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 2:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 2:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 4:31	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 7:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Demai 8:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Eruvin 10:4	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Eruvin 11:18	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Eruvin 11:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Eruvin 11:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim 2:3	book not on disk	krauss-archaeologie
+Tosefta Kelim Batra 1:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 1:6	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 1:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 2:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 2:6	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 4:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 4:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 4:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 4:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:5	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 5:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 6:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 6:6	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 6:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 6:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Batra 7:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Kamma 2:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Kamma 2:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Kamma 3:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Metzia 10:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Metzia 1:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Metzia 3:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kelim Metzia 4:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kiddushin 5:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 3:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 5:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 5:24	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Kilayim 5:26	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Makhshirin 1:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Makhshirin 2:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Makhshirin 2:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Makkot 2:4	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Megillah 4:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Meilah 1:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Menachot 9:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Mikvaot 4:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Moed Katan 1:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Moed Katan 2:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Moed Katan 2:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 6:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 6:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 6:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 8:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 8:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 8:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Niddah 8:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Oholot 16:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Oholot 16:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Oholot 3:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Oktsin 3:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Oktsin 3:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Parah 5:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Pesachim 2:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sanhedrin 12:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sanhedrin 9:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 12:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 12:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 12:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 12:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 1:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 1:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 7:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 7:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shabbat 7:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 3:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 3:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 3:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 4:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 4:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 5:17	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 5:19	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 5:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 6:22	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 6:25	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sheviit 6:27	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Shevuot 1:7	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 15:8	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 15:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 3:15	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 3:16	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 5:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Sotah 7:20	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 10:10	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 10:11	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 10:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 3:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 7:9	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Tahorot 9:12	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Terumot 8:21	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Terumot 9:13	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Yadayim 1:14	no Hebrew text in an open version	krauss-archaeologie
+Tosefta Zavim 4:9	no Hebrew text in an open version	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 10:1	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 10:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 10:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 10:5	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 11:14	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 1:7	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 2:5	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 5:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 6	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 6:1	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 6:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 6:4	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 7:1	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 7:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 7:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 8:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 8:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Rabbah 8:4	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 10:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 10:5	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 10:6	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 1:1	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 2:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 3:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 4:1	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 4:4	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 4:7	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 5:3	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 6:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 7:2	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 8:9	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 9	book not on disk	krauss-archaeologie
+Tractate Derekh Eretz Zuta 9:14	book not on disk	krauss-archaeologie
+Tractate Kallah 5:1	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 10:2	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 10:3	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 1:9	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 2:13	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 2:2	book not on disk	krauss-archaeologie
+Tractate Kallah Rabbati 2:8	book not on disk	krauss-archaeologie
+Tractate Kutim 1:10	book not on disk	krauss-archaeologie
+Tractate Semachot 11:1	book not on disk	krauss-archaeologie
+Tractate Semachot 11:2	book not on disk	krauss-archaeologie
+Tractate Semachot 11:4	book not on disk	krauss-archaeologie
+Tractate Semachot 11:6	book not on disk	krauss-archaeologie
+Tractate Semachot 11:7	book not on disk	krauss-archaeologie
+Tractate Semachot 12:10	book not on disk	krauss-archaeologie
+Tractate Semachot 12:13	book not on disk	krauss-archaeologie
+Tractate Semachot 12:5	book not on disk	krauss-archaeologie
+Tractate Semachot 12:9	book not on disk	krauss-archaeologie
+Tractate Semachot 13:9	book not on disk	krauss-archaeologie
+Tractate Semachot 1:1	book not on disk	krauss-archaeologie
+Tractate Semachot 1:2	book not on disk	krauss-archaeologie
+Tractate Semachot 1:3	book not on disk	krauss-archaeologie
+Tractate Semachot 1:4	book not on disk	krauss-archaeologie
+Tractate Semachot 1:5	book not on disk	krauss-archaeologie
+Tractate Semachot 1:6	book not on disk	krauss-archaeologie
+Tractate Semachot 1:7	book not on disk	krauss-archaeologie
+Tractate Semachot 2:1	book not on disk	krauss-archaeologie
+Tractate Semachot 2:10	book not on disk	krauss-archaeologie
+Tractate Semachot 2:4	book not on disk	krauss-archaeologie
+Tractate Semachot 2:5	book not on disk	krauss-archaeologie
+Tractate Semachot 3:1	book not on disk	krauss-archaeologie
+Tractate Semachot 3:2	book not on disk	krauss-archaeologie
+Tractate Semachot 3:3	book not on disk	krauss-archaeologie
+Tractate Semachot 3:5	book not on disk	krauss-archaeologie
+Tractate Semachot 3:6	book not on disk	krauss-archaeologie
+Tractate Semachot 4:13	book not on disk	krauss-archaeologie
+Tractate Semachot 4:30	book not on disk	krauss-archaeologie
+Tractate Semachot 4:33	book not on disk	krauss-archaeologie
+Tractate Semachot 6:4	book not on disk	krauss-archaeologie
+Tractate Semachot 7:13	book not on disk	krauss-archaeologie
+Tractate Semachot 8:1	book not on disk	krauss-archaeologie
+Tractate Semachot 8:11	book not on disk	krauss-archaeologie
+Tractate Semachot 8:13	book not on disk	krauss-archaeologie
+Tractate Semachot 8:2	book not on disk	krauss-archaeologie
+Tractate Semachot 8:4	book not on disk	krauss-archaeologie
+Tractate Semachot 8:7	book not on disk	krauss-archaeologie
+Tractate Semachot 8:9	book not on disk	krauss-archaeologie
+Tractate Semachot 9:16	book not on disk	krauss-archaeologie
+Tractate Semachot 9:2	book not on disk	krauss-archaeologie
+Tractate Semachot 9:9	book not on disk	krauss-archaeologie
 Yalkut Shimoni on Nach 103	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 1033:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 1044	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1045	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 1046	no Hebrew text in an open version	krauss-lehnwoerter
@@ -60,6 +548,7 @@ Yalkut Shimoni on Nach 1053	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1054	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1056	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1057	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 1057:2	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 1058	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1060	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1061	no Hebrew text in an open version	krauss-lehnwoerter
@@ -74,6 +563,7 @@ Yalkut Shimoni on Nach 122	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 124	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 126	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 129	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 129:5	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 134	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 139	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 147	no Hebrew text in an open version	krauss-lehnwoerter
@@ -86,12 +576,16 @@ Yalkut Shimoni on Nach 162	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 165	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 17	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 18	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 18:7	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 195	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 22	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 257	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 264	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 265	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 266	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 277	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 281	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 285:4	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 301	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 302	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 303	no Hebrew text in an open version	krauss-lehnwoerter
@@ -99,7 +593,8 @@ Yalkut Shimoni on Nach 305	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 309	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 31	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 312	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 320	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 320	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
+Yalkut Shimoni on Nach 320:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 321	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 332	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 335	no Hebrew text in an open version	krauss-lehnwoerter
@@ -107,12 +602,13 @@ Yalkut Shimoni on Nach 336	no Hebrew text in an open version	tzitzat-novel-tzvi
 Yalkut Shimoni on Nach 340	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 346	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 349	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 351	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 351	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 361	no Hebrew text in an open version	arukh, krauss-lehnwoerter
 Yalkut Shimoni on Nach 362	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 363	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 363	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 380	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 389	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 390:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 391	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 397	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 399	no Hebrew text in an open version	krauss-lehnwoerter
@@ -122,7 +618,7 @@ Yalkut Shimoni on Nach 42	no Hebrew text in an open version	tzitzat-novel-tzvi
 Yalkut Shimoni on Nach 428	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 429	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 439	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 445	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 445	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 446	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 450	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 452	no Hebrew text in an open version	krauss-lehnwoerter
@@ -133,10 +629,13 @@ Yalkut Shimoni on Nach 468	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 469	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 470	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 474	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 474:5	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 478	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 478:2	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 480	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 488	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 495:4	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 496:3	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 499	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 503	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 510	no Hebrew text in an open version	krauss-lehnwoerter
@@ -162,6 +661,8 @@ Yalkut Shimoni on Nach 582	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 587	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 593	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 601	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 613:1	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 617:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 624	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 67	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 70	no Hebrew text in an open version	krauss-lehnwoerter
@@ -172,14 +673,18 @@ Yalkut Shimoni on Nach 77	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 78	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 794	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 83	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 842:4	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 864:2	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 873	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 874	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 883	no Hebrew text in an open version	arukh
+Yalkut Shimoni on Nach 883:16	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 89	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 897	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 901	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 904	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 905	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 906:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 907	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 913	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 914	no Hebrew text in an open version	krauss-lehnwoerter
@@ -188,7 +693,9 @@ Yalkut Shimoni on Nach 919	no Hebrew text in an open version	arukh, krauss-lehnw
 Yalkut Shimoni on Nach 92	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 920	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 924	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 932:20	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 935	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 937:16	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 944	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 945	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 946	no Hebrew text in an open version	krauss-lehnwoerter
@@ -197,11 +704,14 @@ Yalkut Shimoni on Nach 950	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 953	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 955	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 959	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 960	no Hebrew text in an open version	arukh, krauss-lehnwoerter
-Yalkut Shimoni on Nach 961	no Hebrew text in an open version	arukh, krauss-lehnwoerter
+Yalkut Shimoni on Nach 960	no Hebrew text in an open version	arukh, krauss-archaeologie, krauss-lehnwoerter
+Yalkut Shimoni on Nach 961	no Hebrew text in an open version	arukh, krauss-archaeologie, krauss-lehnwoerter
+Yalkut Shimoni on Nach 961:29	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 964:1	no Hebrew text in an open version	krauss-archaeologie
+Yalkut Shimoni on Nach 965:1	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 967	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 968	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 969	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 969	no Hebrew text in an open version	krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 971	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 972	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 973	no Hebrew text in an open version	krauss-lehnwoerter
