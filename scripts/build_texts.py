@@ -101,7 +101,7 @@ def collect() -> dict[str, set]:
         if d.name.startswith("openseforim") or not (d / "docs").is_dir():
             continue
         for f in (d / "docs").glob("*.html"):
-            t = f.read_text("utf-8", "ignore")
+            t = f.read_text("utf-8", "ignore").replace("&#x27;", "'")
             for m in re.findall(r'href="https://www\.sefaria\.org/([^"?#]+)', t):
                 refs[norm(urllib.parse.unquote(html.unescape(m)))].add(d.name)
             for m in re.findall(r'<span class="ref"[^>]*>(.*?)</span>', t, re.S):
