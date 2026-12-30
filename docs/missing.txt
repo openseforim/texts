@@ -5,6 +5,7 @@ Avot DeRabbi Natan, Recension B 12:6	no Hebrew text in an open version	krauss-ar
 Avot DeRabbi Natan, Recension B 13:7	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 18:2	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 18:3	no Hebrew text in an open version	bacher-tannaiten
+Avot DeRabbi Natan, Recension B 1:17	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 21:10	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 21:8	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 26:3	no Hebrew text in an open version	bacher-tannaiten
@@ -53,8 +54,10 @@ Avot DeRabbi Natan, Recension B 47:2	no Hebrew text in an open version	bacher-ta
 Avot DeRabbi Natan, Recension B 4:1	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 7:3	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 7:5	no Hebrew text in an open version	bacher-tannaiten
+Avot DeRabbi Natan, Recension B 8:1	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 8:10	no Hebrew text in an open version	bacher-tannaiten
 Avot DeRabbi Natan, Recension B 8:3	no Hebrew text in an open version	bacher-tannaiten
+Avot DeRabbi Natan, Recension B 8:5	no Hebrew text in an open version	bacher-tannaiten
 Beit Yosef	no address	maggid-meisharim
 Daniel 10:54	no such verse, shown without a link	low-flora
 Daniel 10:58	no such verse, shown without a link	low-flora
@@ -77,6 +80,7 @@ II Chronicles 16:27	no such verse, shown without a link	zunz-vortraege
 Iggerot HaRambam, Iggeret Kanaut	no address	iggerot-kenaot
 Immanuel of Rome on Proverbs	no address	immanuel-mahberot
 Isaiah 53:13	no such verse, shown without a link	arukh
+Isaiah 8:32	no such verse, shown without a link	bacher-tannaiten
 Jerusalem Talmud Horayot 3:7	no Hebrew text in an open version	krauss-archaeologie
 Jerusalem Talmud Maasrot 3:8	no Hebrew text in an open version	krauss-archaeologie
 Jerusalem Talmud Maasrot 5:4	no Hebrew text in an open version	krauss-archaeologie
@@ -166,22 +170,26 @@ Sifra, Acharei Mot, Chapter 8:2	no Hebrew text in an open version	bacher-tannait
 Sifra, Acharei Mot, Section 1:2	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Acharei Mot, Section 1:3	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Acharei Mot, Section 7:5	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Acharei Mot, Section 8:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Acharei Mot, Section 8:6	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Baraita DeRabbi Yishmael 17	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Baraita DeRabbi Yishmael 18	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 1:8	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Bechukotai, Chapter 2:1	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 3:7	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 5:1	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 5:2	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 6:2	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Bechukotai, Chapter 8:1	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Bechukotai, Chapter 8:6	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Behar, Chapter 1:3	no Hebrew text in an open version	krauss-archaeologie
-Sifra, Behar, Chapter 4:1	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Behar, Chapter 4:1	no Hebrew text in an open version	bacher-tannaiten, krauss-archaeologie
 Sifra, Behar, Chapter 5:1	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Behar, Chapter 6:8	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Behar, Chapter 9:2	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Behar, Chapter 9:5	no Hebrew text in an open version	krauss-archaeologie
 Sifra, Behar, Section 5:3	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Emor, Chapter 13:7	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Chapter 16:2	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Chapter 16:4	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Chapter 16:5	no Hebrew text in an open version	bacher-tannaiten
@@ -191,6 +199,7 @@ Sifra, Emor, Section 3:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Section 3:15	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 10:15	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 12:2	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Kedoshim, Chapter 1:10	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 4:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 4:9	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 6:1	no Hebrew text in an open version	bacher-tannaiten
@@ -199,11 +208,13 @@ Sifra, Kedoshim, Chapter 7:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 7:3	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 7:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 9:12	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Kedoshim, Section 1:8	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Section 1:9	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Section 3:9	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Section 4:1	no Hebrew text in an open version	bacher-tannaiten
-Sifra, Kedoshim, Section 4:13	no Hebrew text in an open version	krauss-archaeologie
+Sifra, Kedoshim, Section 4:13	no Hebrew text in an open version	bacher-tannaiten, krauss-archaeologie
 Sifra, Kedoshim, Section 4:4	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Metzora, Chapter 3:14	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Metzora, Section 4:4	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Metzora, Section 5:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Shemini, Chapter 1:2	no Hebrew text in an open version	bacher-tannaiten
@@ -219,9 +230,12 @@ Sifra, Tazria Parashat Negaim, Chapter 13:2	no Hebrew text in an open version	ba
 Sifra, Tazria Parashat Negaim, Chapter 9:16	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Tazria Parashat Negaim, Section 1:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Tazria Parashat Negaim, Section 5:6	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Tzav, Chapter 16:10	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Tzav, Chapter 1:1	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Tzav, Chapter 8:1	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Tzav, Section 2:3	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Tzav, Section 8:1	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Vayikra Dibbura DeChovah, Chapter 10:9	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeChovah, Chapter 22:4	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeChovah, Chapter 3:6	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeChovah, Chapter 5:5	no Hebrew text in an open version	bacher-tannaiten
@@ -235,6 +249,7 @@ Sifra, Vayikra Dibbura DeNedavah, Chapter 2:1	no Hebrew text in an open version	
 Sifra, Vayikra Dibbura DeNedavah, Chapter 2:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeNedavah, Chapter 2:13	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeNedavah, Section 13:2	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Vayikra Dibbura DeNedavah, Section 2:4	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeNedavah, Section 2:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeNedavah, Section 4:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Vayikra Dibbura DeNedavah, Section 7:9	no Hebrew text in an open version	bacher-tannaiten
@@ -314,6 +329,7 @@ The Antiquities of the Jews 8:7:4	no Hebrew text in an open version	krauss-archa
 The Antiquities of the Jews 9:1:2	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 9:4:4	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 9:4:5	no Hebrew text in an open version	krauss-archaeologie
+Tosafot on Avodah Zarah 26b:1:1	book not on disk	bacher-tannaiten
 Tosefta Bava Kamma 11:8	no Hebrew text in an open version	krauss-archaeologie
 Tosefta Bava Kamma 1:8	no Hebrew text in an open version	krauss-archaeologie
 Tosefta Bava Metzia 11:18	no Hebrew text in an open version	krauss-archaeologie
@@ -517,6 +533,7 @@ Yalkut Shimoni on Nach 920	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 923:2	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 924	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 929:3	no Hebrew text in an open version	bacher-tannaiten
+Yalkut Shimoni on Nach 929:5	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 932:11	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 932:20	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 935	no Hebrew text in an open version	krauss-lehnwoerter
@@ -531,9 +548,11 @@ Yalkut Shimoni on Nach 953	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 955	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 957:3	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 959	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 959:26	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 959:35	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 960	no Hebrew text in an open version	arukh, krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 960:10	no Hebrew text in an open version	bacher-tannaiten
+Yalkut Shimoni on Nach 960:18	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 961	no Hebrew text in an open version	arukh, krauss-archaeologie, krauss-lehnwoerter
 Yalkut Shimoni on Nach 961:11	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 961:29	no Hebrew text in an open version	krauss-archaeologie
@@ -546,6 +565,7 @@ Yalkut Shimoni on Nach 969	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 971	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 972	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 973	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 973:1	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 974:1	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 979	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 981	no Hebrew text in an open version	krauss-lehnwoerter
