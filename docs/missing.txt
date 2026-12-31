@@ -134,7 +134,7 @@ Midrash Mishlei 19	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 19:1	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 19:2	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 19:3	no Hebrew text in an open version	bacher-tannaiten
-Midrash Mishlei 1:4	no Hebrew text in an open version	bacher-tannaiten
+Midrash Mishlei 1:4	no Hebrew text in an open version	bacher-pal-amoraeer, bacher-tannaiten
 Midrash Mishlei 1:9	no Hebrew text in an open version	bacher-pal-amoraeer, bacher-tannaiten
 Midrash Mishlei 2	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 20:3	no Hebrew text in an open version	bacher-tannaiten
@@ -153,7 +153,7 @@ Midrash Mishlei 25:3	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 26	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 27	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 28:6	no Hebrew text in an open version	bacher-tannaiten
-Midrash Mishlei 2:2	no Hebrew text in an open version	bacher-tannaiten
+Midrash Mishlei 2:2	no Hebrew text in an open version	bacher-pal-amoraeer, bacher-tannaiten
 Midrash Mishlei 31	no Hebrew text in an open version	krauss-lehnwoerter
 Midrash Mishlei 31:1	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 31:2	no Hebrew text in an open version	bacher-tannaiten
@@ -430,6 +430,8 @@ The Antiquities of the Jews 9:1:2	no Hebrew text in an open version	krauss-archa
 The Antiquities of the Jews 9:4:4	no Hebrew text in an open version	krauss-archaeologie
 The Antiquities of the Jews 9:4:5	no Hebrew text in an open version	krauss-archaeologie
 Tosafot on Avodah Zarah 26b:1:1	book not on disk	bacher-tannaiten
+Tosafot on Eruvin 65b:15:1	book not on disk	bacher-pal-amoraeer
+Tosafot on Gittin 47a:6:1	book not on disk	bacher-pal-amoraeer
 Tosafot on Gittin 55b:9:1	book not on disk	bacher-tannaiten
 Tosafot on Niddah 10b:2:1	book not on disk	bacher-pal-amoraeer
 Tosefta Bava Kamma 11:8	no Hebrew text in an open version	krauss-archaeologie
@@ -635,8 +637,11 @@ Yalkut Shimoni on Nach 637:2	no Hebrew text in an open version	bacher-pal-amorae
 Yalkut Shimoni on Nach 643:7	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 659:1	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 662:2	no Hebrew text in an open version	bacher-pal-amoraeer
+Yalkut Shimoni on Nach 667:1	no Hebrew text in an open version	bacher-pal-amoraeer
+Yalkut Shimoni on Nach 667:3	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 67	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 671:5	no Hebrew text in an open version	bacher-tannaiten
+Yalkut Shimoni on Nach 672:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 673:3	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 680:3	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 688:4	no Hebrew text in an open version	bacher-tannaiten
@@ -653,6 +658,7 @@ Yalkut Shimoni on Nach 761	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 764:2	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 77	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 777:4	no Hebrew text in an open version	bacher-pal-amoraeer
+Yalkut Shimoni on Nach 779:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 78	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 781:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 794	no Hebrew text in an open version	arukh
@@ -684,6 +690,7 @@ Yalkut Shimoni on Nach 855:4	no Hebrew text in an open version	bacher-pal-amorae
 Yalkut Shimoni on Nach 862:1	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 862:11	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 862:26	no Hebrew text in an open version	bacher-pal-amoraeer
+Yalkut Shimoni on Nach 863:10	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 864:2	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 868:9	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 873	no Hebrew text in an open version	arukh
@@ -713,12 +720,13 @@ Yalkut Shimoni on Nach 920	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 920:3	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 923:2	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 924	no Hebrew text in an open version	krauss-lehnwoerter
-Yalkut Shimoni on Nach 929:3	no Hebrew text in an open version	bacher-tannaiten
+Yalkut Shimoni on Nach 929:3	no Hebrew text in an open version	bacher-pal-amoraeer, bacher-tannaiten
 Yalkut Shimoni on Nach 929:5	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 92:2	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 932:11	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 932:20	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 935	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 935:16	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 937:16	no Hebrew text in an open version	krauss-archaeologie
 Yalkut Shimoni on Nach 938:11	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 938:8	no Hebrew text in an open version	bacher-tannaiten
