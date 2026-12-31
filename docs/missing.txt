@@ -107,6 +107,7 @@ II Chronicles 16:27	no such verse, shown without a link	zunz-vortraege
 II Samuel 28:15	no such verse, shown without a link	bacher-tannaiten
 Iggerot HaRambam, Iggeret Kanaut	no address	iggerot-kenaot
 Immanuel of Rome on Proverbs	no address	immanuel-mahberot
+Isaiah 4:22	no such verse, shown without a link	bacher-pal-amoraeer
 Isaiah 53:13	no such verse, shown without a link	arukh
 Isaiah 8:32	no such verse, shown without a link	bacher-tannaiten
 Jerusalem Talmud Horayot 3:7	no Hebrew text in an open version	krauss-archaeologie
@@ -191,6 +192,7 @@ Midrash Mishlei 9:2	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 9:3	no Hebrew text in an open version	bacher-tannaiten
 Midrash Mishlei 9:4	no Hebrew text in an open version	bacher-tannaiten
 Minchat Shai on I Samuel 17:36:1	book not on disk	bacher-tannaiten
+Mishnah Avot 2:10	book not on disk	bacher-pal-amoraeer
 Mishnah Avot 4:20	book not on disk	bacher-tannaiten
 Mishnah Avot 6:1	book not on disk	bacher-tannaiten
 Nehemiah 4:29	no such verse, shown without a link	weiss-dor-dor
@@ -277,7 +279,7 @@ Sifra, Emor, Chapter 16:5	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Chapter 17:11	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Chapter 4:18	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Section 13:9	no Hebrew text in an open version	bacher-tannaiten
-Sifra, Emor, Section 14:1	no Hebrew text in an open version	bacher-tannaiten
+Sifra, Emor, Section 14:1	no Hebrew text in an open version	bacher-pal-amoraeer, bacher-tannaiten
 Sifra, Emor, Section 3:12	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Emor, Section 3:15	no Hebrew text in an open version	bacher-tannaiten
 Sifra, Kedoshim, Chapter 10:15	no Hebrew text in an open version	bacher-tannaiten
