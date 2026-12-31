@@ -93,6 +93,7 @@ Daniel 13:58	no such verse, shown without a link	low-flora
 Daniel 13:59	no such verse, shown without a link	low-flora
 Daniel 3:39	no such verse, shown without a link	weiss-dor-dor
 Deuteronomy 48:4	no such verse, shown without a link	kaftor-va-ferah
+Eight Chapters 4:11	book not on disk	bacher-pal-amoraeer
 Exodus 3:46	no such verse, shown without a link	krochmal-moreh
 Ezekiel 9:16	no such verse, shown without a link	zunz-vortraege
 Ezra 13:36	no such verse, shown without a link	weiss-dor-dor
@@ -490,6 +491,7 @@ Yalkut Shimoni on Nach 1045	no Hebrew text in an open version	arukh, krauss-lehn
 Yalkut Shimoni on Nach 1046	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1048	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1049	no Hebrew text in an open version	krauss-lehnwoerter
+Yalkut Shimoni on Nach 1049:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 1051	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1053	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 1053:1	no Hebrew text in an open version	bacher-pal-amoraeer
@@ -526,6 +528,7 @@ Yalkut Shimoni on Nach 134	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 139	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 141:1	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 141:13	no Hebrew text in an open version	bacher-pal-amoraeer
+Yalkut Shimoni on Nach 141:16	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 146:9	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 147	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 148:4	no Hebrew text in an open version	bacher-tannaiten
@@ -702,6 +705,7 @@ Yalkut Shimoni on Nach 730:2	no Hebrew text in an open version	bacher-tannaiten
 Yalkut Shimoni on Nach 746:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 750:1	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 750:8	no Hebrew text in an open version	bacher-tannaiten
+Yalkut Shimoni on Nach 755:2	no Hebrew text in an open version	bacher-pal-amoraeer
 Yalkut Shimoni on Nach 756	no Hebrew text in an open version	krauss-lehnwoerter
 Yalkut Shimoni on Nach 761	no Hebrew text in an open version	arukh
 Yalkut Shimoni on Nach 764:2	no Hebrew text in an open version	bacher-tannaiten
